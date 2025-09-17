@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
+  <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="c041bc37-5ea0-4a5e-9f58-2225f6ca7aa3">
+    <conditionals type="faultinfo.conditional.Conditional" uuid="329034d4-2e8c-4709-8bf6-a105dc85f2c0">
+      <checksum>87c26cfe-3293-4fcf-8ef6-37b4764beab7</checksum>
+      <condition>t &gt; (firstTurnStartTime -1 ) &amp; t &lt; (firstTurnStartTime + 1)</condition>
+      <conditionalTriggers type="faultinfo.ConditionalTrigger" uuid="b34672c3-105c-479e-a83f-4cb32d07fc09"/>
+      <mustBeLogged>false</mustBeLogged>
+      <name>injectGust</name>
+      <resyncRefBlkID></resyncRefBlkID>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="f6a53c58-67e0-4022-b067-76fa3301d24b">
+        <expression>firstTurnStartTime</expression>
+        <name>firstTurnStartTime</name>
+      </symbols>
+    </conditionals>
+    <faultContainers type="faultinfo.FaultContainer" uuid="a113d613-6522-4b3f-87c4-c832c33832e4">
+      <activeFault type="faultinfo.SLFault" uuid="7af7dd62-66a9-4235-9eba-3ac90ab56c78"/>
+      <faultedEntityID>Outport|HelicopterSTPAFixed:2110|1</faultedEntityID>
+      <faultedEntityName>HelicopterSTPAFixed/Sensor/Bias/Outport/1</faultedEntityName>
+      <faults type="faultinfo.SLFault" uuid="7af7dd62-66a9-4235-9eba-3ac90ab56c78">
+        <checksum>25645dcd-ceb5-4b43-b304-3f4a04dddb40</checksum>
+        <faultDescription></faultDescription>
+        <faultName>suddenGust</faultName>
+        <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+        <triggerOn type="faultinfo.ConditionalTrigger" uuid="b34672c3-105c-479e-a83f-4cb32d07fc09">
+          <isPersistent>false</isPersistent>
+        </triggerOn>
+      </faults>
+      <isEnabled>true</isEnabled>
+    </faultContainers>
+    <isEnabled>true</isEnabled>
+    <lastUpdatedAt>2025-09-17T16:03:53</lastUpdatedAt>
+    <modelName>HelicopterSTPAFixed</modelName>
+    <modelUUID>d8c18672-ba94-4238-8be9-b2b3049da706</modelUUID>
+  </faultinfo.FaultContainerSet>
+  <faultinfo.FailureModeContainer type="faultinfo.FailureModeContainer" uuid="cb5835d2-d666-424a-b703-c538aeca81ce">
+    <failureModes type="faultinfo.FailureMode" uuid="18b1bcdd-9d21-4002-a423-765ffdb08399">
+      <ID>1</ID>
+      <associatedFaults type="faultinfo.SLFault" uuid="7af7dd62-66a9-4235-9eba-3ac90ab56c78"/>
+      <faultSubsystemName>suddentGust</faultSubsystemName>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+    </failureModes>
+    <faultModelName>HelicopterSTPAFixed_FaultModel</faultModelName>
+    <faultModelUUID>a9fd3c89-f496-47e6-a871-dded1b2d311c</faultModelUUID>
+  </faultinfo.FailureModeContainer>
+</MF0>
