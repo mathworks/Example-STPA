@@ -1,5 +1,5 @@
 edit HelicopterSTPA.mlx
-firstTurnStartTime = 40;
+firstTurnStartTime = 44;
 levelFlightStartTime = 20;
-GustBias = 0.03;
+GustBias = 2;
 load_system("HelicopterSTPA.slx")

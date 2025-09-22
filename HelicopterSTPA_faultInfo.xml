@@ -2,11 +2,11 @@
 <MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
   <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="82dbfdad-9dc1-4328-8165-a91449d01333">
     <conditionals type="faultinfo.conditional.Conditional" uuid="8a1ca56c-dc66-46c2-901c-2569f9ad1057">
-      <checksum>a94d3542-2b2b-49c7-a304-2d20cc225310</checksum>
+      <checksum>7e52335f-2823-4ffb-b653-da1d5427381d</checksum>
       <condition>t &gt; (firstTurnStartTime - 1) &amp; t &lt;  (firstTurnStartTime  + 2)</condition>
       <conditionalTriggers type="faultinfo.ConditionalTrigger" uuid="06c6086f-b310-4287-8404-a5f539b88c52"/>
       <mustBeLogged>true</mustBeLogged>
-      <name>TriggerGust</name>
+      <name>injectGust</name>
       <resyncRefBlkID></resyncRefBlkID>
       <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
       <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="9aa15a86-ea78-44ce-8ec1-71b0ae56ca0a">
@@ -19,9 +19,9 @@
       <faultedEntityID>Outport|HelicopterSTPA:2110|1</faultedEntityID>
       <faultedEntityName>HelicopterSTPA/Sensor/Bias/Outport/1</faultedEntityName>
       <faults type="faultinfo.SLFault" uuid="aa3363b8-d9c9-4bff-87dd-ee3261de9149">
-        <checksum>11f811cf-1132-4690-9ff1-3272b2a453dc</checksum>
+        <checksum>95664161-a576-44fa-953a-3c8404415b57</checksum>
         <faultDescription></faultDescription>
-        <faultName>injectGust</faultName>
+        <faultName>suddenGust</faultName>
         <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
         <triggerOn type="faultinfo.ConditionalTrigger" uuid="06c6086f-b310-4287-8404-a5f539b88c52">
           <isPersistent>false</isPersistent>
@@ -29,8 +29,8 @@
       </faults>
       <isEnabled>true</isEnabled>
     </faultContainers>
-    <isEnabled>true</isEnabled>
-    <lastUpdatedAt>2025-09-17T15:24:58</lastUpdatedAt>
+    <isEnabled>false</isEnabled>
+    <lastUpdatedAt>2025-09-21T21:39:20</lastUpdatedAt>
     <modelName>HelicopterSTPA</modelName>
     <modelUUID>d8c18672-ba94-4238-8be9-b2b3049da706</modelUUID>
   </faultinfo.FaultContainerSet>
