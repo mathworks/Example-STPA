@@ -2,16 +2,16 @@
 <MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
   <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="82dbfdad-9dc1-4328-8165-a91449d01333">
     <conditionals type="faultinfo.conditional.Conditional" uuid="8a1ca56c-dc66-46c2-901c-2569f9ad1057">
-      <checksum>7e52335f-2823-4ffb-b653-da1d5427381d</checksum>
-      <condition>t &gt; (firstTurnStartTime - 1) &amp; t &lt;  (firstTurnStartTime  + 2)</condition>
+      <checksum>7f01c85d-be67-4451-bc26-8b862c0e2014</checksum>
+      <condition>t &gt; (levelFlightStartTime + 4) &amp; t &lt;  (levelFlightStartTime + 6)</condition>
       <conditionalTriggers type="faultinfo.ConditionalTrigger" uuid="06c6086f-b310-4287-8404-a5f539b88c52"/>
       <mustBeLogged>true</mustBeLogged>
       <name>injectGust</name>
       <resyncRefBlkID></resyncRefBlkID>
       <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
-      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="9aa15a86-ea78-44ce-8ec1-71b0ae56ca0a">
-        <expression>firstTurnStartTime</expression>
-        <name>firstTurnStartTime</name>
+      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="aa509526-f44e-4b12-a9c2-29824a3b84a7">
+        <expression>levelFlightStartTime</expression>
+        <name>levelFlightStartTime</name>
       </symbols>
     </conditionals>
     <faultContainers type="faultinfo.FaultContainer" uuid="b56146cb-b0a9-4138-8cdc-6f63a633e39a">
@@ -19,7 +19,7 @@
       <faultedEntityID>Outport|HelicopterSTPA:2110|1</faultedEntityID>
       <faultedEntityName>HelicopterSTPA/Sensor/Bias/Outport/1</faultedEntityName>
       <faults type="faultinfo.SLFault" uuid="aa3363b8-d9c9-4bff-87dd-ee3261de9149">
-        <checksum>95664161-a576-44fa-953a-3c8404415b57</checksum>
+        <checksum>df77f869-eb33-4707-8862-1800cff3a6e9</checksum>
         <faultDescription></faultDescription>
         <faultName>suddenGust</faultName>
         <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
@@ -29,8 +29,8 @@
       </faults>
       <isEnabled>true</isEnabled>
     </faultContainers>
-    <isEnabled>false</isEnabled>
-    <lastUpdatedAt>2025-09-21T21:39:20</lastUpdatedAt>
+    <isEnabled>true</isEnabled>
+    <lastUpdatedAt>2025-09-24T14:19:23</lastUpdatedAt>
     <modelName>HelicopterSTPA</modelName>
     <modelUUID>d8c18672-ba94-4238-8be9-b2b3049da706</modelUUID>
   </faultinfo.FaultContainerSet>
