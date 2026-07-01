@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HarnessInformation>
+  <Harness>
+    <P Name="Name">HelicopterSTPA_AttitudeAndAltitudeControl_LevelCruiseMode_draft_harness</P>
+    <P Name="Description"/>
+    <P Name="CreatedBy">patcanny</P>
+    <P Name="CreatedOn">Wed Jul 01 16:03:44 2026</P>
+    <P Name="ModifiedBy">patcanny</P>
+    <P Name="LastSaved">Wed Jul 01 16:03:50 2026</P>
+    <P Name="Owner">2167</P>
+    <P Name="OwnerType">SS_HARNESS</P>
+    <P Name="OwnerPath">Attitude and Altitude Control/Level Cruise Mode</P>
+    <P Name="Directory"/>
+    <P Name="FileName">HelicopterSTPA_AttitudeAndAltitudeControl_LevelCruiseMode_draft_harness.slx</P>
+    <P Name="SavedVersion">26.1</P>
+    <P Name="HarnessUUID">a9f99e0d-61f6-4492-b04e-84e47f40e693</P>
+    <P Name="HarnessConnectionsMap">0,1,2,3|0,1,2|0,0,0,0||</P>
+    <P Name="VerificationMode">0</P>
+    <P Name="HarnessOwnerCheckSum">0,0,0,0</P>
+    <P Name="RebuildOnOpen">false</P>
+    <P Name="RebuildModelData">false</P>
+    <P Name="Graphical">true</P>
+    <P Name="DriveFcnCallWithTS">true</P>
+    <P Name="ScheduleInitTermReset">false</P>
+    <P Name="AutoShapeInputs">false</P>
+    <P Name="SLDVCompatible">no</P>
+    <P Name="SynchronizationMode">1</P>
+    <P Name="IsImported">false</P>
+    <P Name="PostRebuildCB"/>
+    <P Name="IsCodeContext">false</P>
+    <P Name="SchedulerBlock">1</P>
+    <P Name="SourceTypeString">Signal Editor</P>
+    <P Name="SinkTypeString">Outport</P>
+    <P Name="CustomSourcePath"/>
+    <P Name="CustomSinkPath"/>
+    <P Name="BlockSIDs">9|20|0|0|0|0|0</P>
+    <P Name="OpenGraphs"/>
+    <P Name="ExistingBuildFolder"/>
+    <P Name="FunctionInterfaceName"/>
+    <P Name="SysArchSUTModel"/>
+  </Harness>
+  <Harness>
+    <P Name="Name">HelicopterSTPA_AttitudeAndAltitudeControl_LevelCruiseMode_final_harness</P>
+    <P Name="Description"/>
+    <P Name="CreatedBy">patcanny</P>
+    <P Name="CreatedOn">Wed Jul 01 16:07:44 2026</P>
+    <P Name="ModifiedBy">patcanny</P>
+    <P Name="LastSaved">Wed Jul 01 16:07:48 2026</P>
+    <P Name="Owner">2167</P>
+    <P Name="OwnerType">SS_HARNESS</P>
+    <P Name="OwnerPath">Attitude and Altitude Control/Level Cruise Mode</P>
+    <P Name="Directory"/>
+    <P Name="FileName">HelicopterSTPA_AttitudeAndAltitudeControl_LevelCruiseMode_final_harness.slx</P>
+    <P Name="SavedVersion">26.1</P>
+    <P Name="HarnessUUID">ca57c615-eb95-45f7-9f7e-c8b4c42d2e76</P>
+    <P Name="HarnessConnectionsMap">0,1,2,3|0,1,2|0,0,0,0||</P>
+    <P Name="VerificationMode">0</P>
+    <P Name="HarnessOwnerCheckSum">0,0,0,0</P>
+    <P Name="RebuildOnOpen">false</P>
+    <P Name="RebuildModelData">false</P>
+    <P Name="Graphical">false</P>
+    <P Name="DriveFcnCallWithTS">true</P>
+    <P Name="ScheduleInitTermReset">false</P>
+    <P Name="AutoShapeInputs">false</P>
+    <P Name="SLDVCompatible">no</P>
+    <P Name="SynchronizationMode">1</P>
+    <P Name="IsImported">false</P>
+    <P Name="PostRebuildCB"/>
+    <P Name="IsCodeContext">false</P>
+    <P Name="SchedulerBlock">1</P>
+    <P Name="SourceTypeString">Signal Editor</P>
+    <P Name="SinkTypeString">Outport</P>
+    <P Name="CustomSourcePath"/>
+    <P Name="CustomSinkPath"/>
+    <P Name="BlockSIDs">9|24|0|0|0|0|0</P>
+    <P Name="OpenGraphs"/>
+    <P Name="ExistingBuildFolder"/>
+    <P Name="FunctionInterfaceName"/>
+    <P Name="SysArchSUTModel"/>
+  </Harness>
+  <ModelMetadata>
+    <P Name="ModelUUID">d8c18672-ba94-4238-8be9-b2b3049da706</P>
+    <P Name="OwnerBDName">HelicopterSTPA</P>
+  </ModelMetadata>
+</HarnessInformation>

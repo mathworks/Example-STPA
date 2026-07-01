@@ -29,8 +29,8 @@
       </faults>
       <isEnabled>true</isEnabled>
     </faultContainers>
-    <isEnabled>true</isEnabled>
-    <lastUpdatedAt>2025-09-24T14:19:23</lastUpdatedAt>
+    <isEnabled>false</isEnabled>
+    <lastUpdatedAt>2026-04-24T15:12:39</lastUpdatedAt>
     <modelName>HelicopterSTPA</modelName>
     <modelUUID>d8c18672-ba94-4238-8be9-b2b3049da706</modelUUID>
   </faultinfo.FaultContainerSet>
