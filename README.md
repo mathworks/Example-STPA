@@ -1,10 +1,14 @@
-# Leveraging Simulation and Automation for STPA
+# Leveraging Simulation and Automation for System-Theoretic Process Analysis (STPA) 
+
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mathworks/Example-STPA&project=HelicopterSTPA.prj)
 
 This example shows how Model-Based Design workflows can support a System-Theoretic Process Analysis (STPA) study for a helicopter flight control concept.
 
-The scenario focuses on a proposed "Level Cruise Mode" capability. The example uses a simplified helicopter model, a Stateflow implementation of the mode logic, a System Composer control structure, Safety Analysis Manager artifacts, and Simulink Test assets to walk through a representative STPA workflow. The goal is to illustrate how simulation, traceability, and structured safety artifacts can help engineering teams explore hazards, unsafe control actions, and candidate mitigations.
+The scenario focuses on a proposed "Level Cruise Mode" capability. The example uses a simplified helicopter model, a Stateflow implementation of the mode logic, a System Composer&trade; control structure, Safety Analysis Manager artifacts, and Simulink Test&trade; assets to walk through a representative STPA workflow. The goal is to illustrate how simulation, traceability, and structured safety artifacts can help engineering teams explore hazards, unsafe control actions, and candidate mitigations.
 
-## What This Example Demonstrates
+This example demonstrates how cross-disciplinary teams can use automation, traceability, and simulation to conduct a systematic, comprehensive STPA program. Specific attention is paid to the use of simulation in Simulink&reg; to identify loss scenarios.
+
+## What This Example Includes
 
 - A behavior model for a helicopter flight control system in Simulink and Stateflow
 - A control structure model created with System Composer
@@ -40,7 +44,7 @@ This example uses the following MathWorks products:
 
 - MATLAB&reg;
 - Simulink&reg;
-- Stateflow&trade;
+- Stateflow&reg;
 - System Composer&trade;
 - Requirements Toolbox&trade;
 - Simulink Fault Analyzer&trade;
