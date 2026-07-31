@@ -20,6 +20,6 @@ function allPassed = runLinkedTests(tableRow)
     if allPassed
         addFlag(tableRow,"check","Description","All tests passed...");
     else
-        addFlag(tableRow, "check", "Description", "One or more tests failed!");
+        addFlag(tableRow, "error", "Description", "One or more tests failed!");
     end
 end
