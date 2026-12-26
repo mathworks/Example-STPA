@@ -88,6 +88,6 @@ This example uses the following MathWorks products:
 
 ## Reference
 
-Leveson, N. G., and Thomas, J. P., *STPA Handbook*, MIT Partnership for a Systems Approach to Safety (PSAS), Cambridge, MA, Mar. 2018. Available from the [MIT PSAS site](https://psas.scripts.mit.edu/home/materials/).
+Leveson, N. G., and Thomas, J. P., *STPA Handbook*, MIT Partnership for a Systems Approach to Safety (PSAS), Cambridge, MA, Mar. 2018. Available from the [MIT PSAS site](https://psas.mit.edu/materials).
 
 *Copyright 2026 The MathWorks, Inc.*
